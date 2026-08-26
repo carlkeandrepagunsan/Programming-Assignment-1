@@ -1,7 +1,7 @@
 # Programming-Assignment-1
 **Carl Keandre Pagunsan | 2ECE-C** <br>
 The repository contains the Programming Assignment 1 for the ECE2112 or Advanced Computer Programming and Algorithms Class.
-The objectives of the assignment were to:
+The objectives of the assignment are to:
 1. show the ability to use basic Python functions, operators, and string operations;
 2. manipulate strings using indexing, slicing, and built-in string methods;
 3. apply sequence unpacking to manipulate the elements of a list; and
