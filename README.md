@@ -65,5 +65,5 @@ def swap_bookends(items):
 ```
 Thank you for reading!
 
-**VERSION HISTORY**  
+# VERSION HISTORY
 August 27, 2026 - README File created
